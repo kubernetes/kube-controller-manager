@@ -7,9 +7,9 @@ go 1.26.0
 godebug default=go1.26
 
 require (
-	k8s.io/apimachinery v0.0.0-20261204173747-549d6ec17c8a
-	k8s.io/cloud-provider v0.0.0-20261204211135-52038c04fd8c
-	k8s.io/controller-manager v0.0.0-20261204210425-96b39a928ff5
+	k8s.io/apimachinery v0.36.8
+	k8s.io/cloud-provider v0.36.8
+	k8s.io/controller-manager v0.36.8
 )
 
 require (
@@ -25,7 +25,7 @@ require (
 	golang.org/x/text v0.43.0 // indirect
 	gopkg.in/check.v1 v1.0.0-20201130134442-10cb98267c6c // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
-	k8s.io/component-base v0.0.0-20261204184545-a8fc20a32f18 // indirect
+	k8s.io/component-base v0.36.8 // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
 	k8s.io/kube-openapi v0.0.0-20260317180543-43fb72c5454a // indirect
 	k8s.io/utils v0.0.0-20260210185600-b8788abfbbc2 // indirect
