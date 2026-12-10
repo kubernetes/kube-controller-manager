@@ -7,9 +7,9 @@ go 1.27.0
 godebug default=go1.27
 
 require (
-	k8s.io/apimachinery v0.0.0-20261209032303-7745b5fdebc7
-	k8s.io/cloud-provider v0.0.0-20261209073843-1aaf21aac876
-	k8s.io/controller-manager v0.0.0-20261209072942-080443c9f0e4
+	k8s.io/apimachinery v0.38.0-rc.1
+	k8s.io/cloud-provider v0.38.0-rc.1
+	k8s.io/controller-manager v0.38.0-rc.1
 )
 
 require (
@@ -20,7 +20,7 @@ require (
 	golang.org/x/net v0.63.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
-	k8s.io/component-base v0.0.0-20261209043822-a170e7f6de0c // indirect
+	k8s.io/component-base v0.38.0-rc.1 // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd // indirect
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 // indirect
